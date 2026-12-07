@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.7](https://github.com/damacus/paperless-cli/compare/v2.1.6...v2.1.7) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update rust crate lopdf to 0.48.0 ([#57](https://github.com/damacus/paperless-cli/issues/57)) ([77668d7](https://github.com/damacus/paperless-cli/commit/77668d77c29a67c09185a32cc7e872b092174a12))
+
 ## [2.1.6](https://github.com/damacus/paperless-cli/compare/v2.1.5...v2.1.6) (2026-11-23)
 
 
