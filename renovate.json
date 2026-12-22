@@ -24,6 +24,23 @@
       "matchPackageNames": ["actions/checkout", "dtolnay/rust-toolchain"],
       "additionalBranchPrefix": "release-",
       "semanticCommitType": "fix"
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:checkedAutomerge"
+      ],
+      "matchPackageNames": [
+        "*"
+      ]
+    },
+    {
+      "extends": [
+        "github>damacus/renovate-config:manualDigestUpdates"
+      ],
+      "matchUpdateTypes": [
+        "digest",
+        "pinDigest"
+      ]
     }
   ]
 }
