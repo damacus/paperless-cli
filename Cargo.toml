@@ -21,7 +21,7 @@ mime_guess = "2.0.5"
 lopdf = "0.48.0"
 ratatui = { version = "0.30.2", features = ["unstable-rendered-line-info"] }
 reqwest = { version = "0.13.4", default-features = false, features = ["blocking", "form", "json", "multipart", "query", "rustls"] }
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.150"
 thiserror = "2.0.18"
